@@ -1,0 +1,55 @@
+[*]
+[*] GTKWave Analyzer v3.3.90 (w)1999-2018 BSI
+[*] Tue Apr 07 09:07:29 2026
+[*]
+[dumpfile] "C:\Users\anush\OneDrive\Desktop\8bit_alu_project\alu.vcd"
+[dumpfile_mtime] "Tue Apr 07 08:51:06 2026"
+[dumpfile_size] 727
+[savefile] "C:\Users\anush\OneDrive\Desktop\8bit_alu_project\waveform_8bit.gtkw"
+[timestart] 3
+[size] 1536 793
+[pos] -31993 -31993
+*-0.912229 3 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] alu_tb.
+[sst_width] 197
+[signals_width] 118
+[sst_expanded] 1
+[sst_vpaned_height] 221
+@c00022
+alu_tb.uut.A[7:0]
+@28
+(0)alu_tb.uut.A[7:0]
+(1)alu_tb.uut.A[7:0]
+(2)alu_tb.uut.A[7:0]
+(3)alu_tb.uut.A[7:0]
+(4)alu_tb.uut.A[7:0]
+(5)alu_tb.uut.A[7:0]
+(6)alu_tb.uut.A[7:0]
+(7)alu_tb.uut.A[7:0]
+@1401200
+-group_end
+@22
+alu_tb.uut.B[7:0]
+@c00029
+alu_tb.uut.opcode[2:0]
+@28
+(0)alu_tb.uut.opcode[2:0]
+(1)alu_tb.uut.opcode[2:0]
+(2)alu_tb.uut.opcode[2:0]
+@1401201
+-group_end
+@c00022
+alu_tb.uut.result[7:0]
+@28
+(0)alu_tb.uut.result[7:0]
+(1)alu_tb.uut.result[7:0]
+(2)alu_tb.uut.result[7:0]
+(3)alu_tb.uut.result[7:0]
+(4)alu_tb.uut.result[7:0]
+(5)alu_tb.uut.result[7:0]
+(6)alu_tb.uut.result[7:0]
+(7)alu_tb.uut.result[7:0]
+@1401200
+-group_end
+[pattern_trace] 1
+[pattern_trace] 0
